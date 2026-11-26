@@ -24,3 +24,4 @@ GoHighLevel, WordPress, Next.js, Supabase, Vercel, Zapier, Make, Claude and Open
 
 - OnlineJobs.ph profile: https://www.onlinejobs.ph/jobseekers/info/179814
 - Resume and portfolio: https://drive.google.com/file/d/1f6G9OIkJskXTE5t7VAwrcGiR-9Xe1bNz/view?usp=sharing
+- WhatsApp: +639661735833
